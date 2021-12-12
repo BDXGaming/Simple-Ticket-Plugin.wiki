@@ -10,4 +10,4 @@
 - Run the server once to create the plugin resource folder (Called Simple-Ticket)
 - Open the file and edit the file called "config.yml" to your desired settings 
 - Restart the server or use /treload to reload the config
-- Configure permissions using the permission manager of your choice and enjoy!
+- [Configure permissions](https://github.com/BDXGaming/Simple-Ticket-Plugin/wiki/permissions) using the permission manager of your choice and enjoy!
