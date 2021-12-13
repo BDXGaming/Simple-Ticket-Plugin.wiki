@@ -14,3 +14,4 @@
 
 ## More information
 [Commands](https://github.com/BDXGaming/Simple-Ticket-Plugin/wiki/Commands)
+[For Developers](https://github.com/BDXGaming/Simple-Ticket-Plugin/wiki/Depending-on-Simple-Ticket)
