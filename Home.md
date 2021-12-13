@@ -11,3 +11,6 @@
 - Open the file and edit the file called "config.yml" to your desired settings 
 - Restart the server or use /treload to reload the config
 - [Configure permissions](https://github.com/BDXGaming/Simple-Ticket-Plugin/wiki/permissions) using the permission manager of your choice and enjoy!
+
+## More information
+[Commands](https://github.com/BDXGaming/Simple-Ticket-Plugin/wiki/Commands)
