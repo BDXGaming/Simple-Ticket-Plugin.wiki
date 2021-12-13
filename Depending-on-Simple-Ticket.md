@@ -12,3 +12,14 @@ There are currently 6 custom events that are availible from the Simple Ticket pl
   - Called when a ticket is closed
 * ticketCreateEvent
   - Called when a ticket is created
+
+# Utilities
+Simple Ticket has a few built-in utilities used within the project that may also be helpful. 
+### timeConverters
+* getDuration
+  - Converts the given String duration into a second-based duration 
+  - Accepts (m, h, hr, d, day) 
+  - Ex: Input (1h) -> 3600
+* getStringDuration
+  - Converts the int into a String time 
+  - The int should represent the number of seconds which is desired to be converted
