@@ -27,4 +27,57 @@ This is the main ticket command used in the plugin. This command is used to eith
 - ticket.ticket (To reply to tickets that the player has open)
 - ticket.ticket.staff (To claim,close,history of tickets)
 
+## treload
+### Aliases
+- ticketreload
+### Use
+- Reloads the configuration file for the plugin and reconnects to the database that the plugin is using.
+### Permission
+- ticket.reload
 
+## /tpunish
+### Aliases
+- tban
+- tblock
+### Use
+- This command prevents users from opening tickets for the time given in the command
+- /<command> <user> <duration> <reason>
+- See Punishments for more details
+### Permission 
+- ticket.ticket.staff
+
+## /tunpunish
+### Aliases
+- tunmute
+- tunban
+- tfree
+### Use
+- This command removes an active punishment from a player, means that they can once more open tickets. /<command> <player>
+### Permission
+- ticket.ticket.staff
+
+## /thist
+### Aliases
+- thistory
+### Use
+- This allows the executor to view the punishment history for a given user. /<command> <player>
+### Permission
+- ticket.ticket.staff
+
+## /viewpunishments
+### Aliases
+- tactivepunishments
+- tlive
+### Use
+- This shows the names of all players who are currently punished. /<command> 
+### Permission
+- ticket.ticket.staff
+
+## cleartickethist
+### Aliases
+- thistclear
+- clearhist
+### Use
+- Clears the Simple-Ticket punishment history for the given user. /<command> <player>
+### Permission
+- ticket.ticket.staff.clearhist
